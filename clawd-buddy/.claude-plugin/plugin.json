@@ -1,0 +1,6 @@
+{
+  "name": "clawd-buddy",
+  "version": "0.2.0",
+  "description": "A tiny Clawd beside the message box that reacts to what Claude is doing",
+  "types": "./types/index.d.ts"
+}
